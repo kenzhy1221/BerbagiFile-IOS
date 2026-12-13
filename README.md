@@ -6,7 +6,7 @@
 
 Bagian dari keluarga aplikasi **BerbagiFile** (Android, Windows, Linux, iOS).
 
-<a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-unsigned.ipa">
+<a href="https://github.com/kenzhy1221/BerbagiFile-IOS/raw/refs/heads/main/BerbagiFile-unsigned.ipa">
   <img src="https://img.shields.io/badge/Download-BerbagiFile%20iOS%20(.ipa)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download BerbagiFile iOS" height="48">
 </a>
 
@@ -49,7 +49,7 @@ Bagian dari keluarga aplikasi **BerbagiFile** (Android, Windows, Linux, iOS).
 Klik tombol di bawah untuk langsung mengunduh file `.ipa`:
 
 <p align="center">
-  <a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-unsigned.ipa">
+  <a href="https://github.com/kenzhy1221/BerbagiFile-IOS/raw/refs/heads/main/BerbagiFile-unsigned.ipa">
     <img src="https://img.shields.io/badge/Download-BerbagiFile%20iOS%20(.ipa)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download BerbagiFile iOS" height="56">
   </a>
 </p>
